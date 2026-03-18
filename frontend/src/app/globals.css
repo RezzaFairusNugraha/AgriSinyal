@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #2D5A27;
+  --color-secondary: #FFD700;
+  --color-background-gravel: #F9F9F9;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-noto: 'Noto Sans', sans-serif;
+}
+
+:root {
+  --background: #F9F9F9;
+  --foreground: #2D5A27;
+}
+
+/* Dark mode disabled — always use light background */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}

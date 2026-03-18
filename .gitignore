@@ -1,0 +1,18 @@
+# dependencies (Gunakan wildcard **/ agar mencakup semua sub-folder)
+**/node_modules/
+**/.pnp
+**/.pnp.*
+**/.yarn/*
+
+# next.js & build (Cari di folder frontend/ atau lainnya)
+**/.next/
+**/out/
+**/build/
+**/dist/
+
+# backend (Tambahkan ini untuk Python/FastAPI kamu)
+**/__pycache__/
+**/.venv/
+**/venv/
+**/.pytest_cache/
+**/*.pyc
